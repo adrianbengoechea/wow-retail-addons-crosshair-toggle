@@ -1,0 +1,8 @@
+## Interface: 110002
+## Title: Crosshair Toggle
+## Notes: Crosshair centrado con tamaño configurable. Se sincroniza con Mouselook. /crosshair para opciones.
+## Author: adrianbeng
+## Version: 1.2
+## SavedVariables: CrosshairDB
+
+CrosshairToggle.lua

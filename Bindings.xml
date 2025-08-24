@@ -1,0 +1,19 @@
+<!-- <Bindings>
+  <Binding name="TOGGLE_CROSSHAIR" header="CROSSHAIR_TOGGLE" runOnDown="true">
+    CrosshairToggle_Toggle();
+  </Binding>
+</Bindings> -->
+
+<Bindings>
+
+  <!-- Header shown in the Key Bindings UI -->
+  <Binding name="HOLDTOLOOK_TOGGLE" runOnUp="false">
+    HoldToLook_Toggle()
+  </Binding>
+
+  <!-- Optional: bindable "Stop" in case you want a hard stop key -->
+  <Binding name="HOLDTOLOOK_STOP" runOnUp="false">
+    HoldToLook_Stop()
+  </Binding>
+  
+</Bindings>
